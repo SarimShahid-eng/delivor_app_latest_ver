@@ -1,0 +1,262 @@
+.receipt .card-box p {
+  border-bottom: 1px solid #e4e4e4;
+  line-height: 35px;
+}
+.no-event {
+  pointer-events: none;
+}
+.fit-image {
+  object-fit: cover;
+}
+.valign {
+  vertical-align: middle !important;
+}
+.custom_filters .card-widgets > a:not(.collapsed) i:before {
+  content: "\F374";
+}
+.invoice .logo {
+  line-height: 1;
+}
+.left-side-menu-dark .navbar-custom,
+.page-item.active .page-link {
+  background-color: #fff;
+}
+.page-item.active .page-link {
+  border-color: #fff;
+}
+.btn-primary {
+  border-color: #ff3c00;
+  background-color: #ff3c00;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(:disabled):active {
+  background-color: #218c30;
+  border-color: #218c30;
+}
+a {
+  color: #2bb53e;
+}
+a:hover {
+  color: #218c30;
+}
+body.authentication-bg {
+  background-color: #ff3c00;
+}
+body.authentication-bg a {
+  color: #fff;
+}
+body.authentication-bg footer {
+  color: #fff;
+}
+.dianuj_custom_table .dataTables_filter,
+.dianuj_custom_table .dt-buttons,
+.dianuj_custom_table .dataTables_length,
+.dianuj_custom_table .dataTables_info,
+.dianuj_custom_table .dataTables_paginate {
+  display: none !important;
+}
+.admin_amenities .order_list {
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.admin_amenities .order_list li {
+  padding-left: 30px;
+  position: relative;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  padding: 10px 10px 10px 40px;
+  margin-bottom: -1px;
+}
+.admin_amenities .order_list li:first-child {
+  border-top-left-radius: 0.25rem;
+  border-top-right-radius: 0.25rem;
+}
+.admin_amenities .order_list li:last-child {
+  margin-bottom: 0;
+  border-bottom-right-radius: 0.25rem;
+  border-bottom-left-radius: 0.25rem;
+}
+.admin_amenities .order_list li a {
+  font-size: 14px;
+  font-family: Poppins, sans-serif;
+  color: #6c757d;
+  line-height: 1.67;
+}
+.admin_amenities .order_list li a span {
+  color: #39b54a;
+  left: 15px;
+  position: absolute;
+}
+.admin_amenities .order_list li a span:before {
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+}
+.admin_amenities .order_list li a span.flaticon-tick:before {
+  content: "\f00c";
+}
+.admin_amenities .order_list li a span.flaticon-close:before {
+  content: "\f00d";
+}
+
+
+.topnav {
+    background: #ff3f03;
+    box-shadow: 0 0 35px 0 rgba(154, 161, 171, 0.15);
+    margin-top: 70px;
+    padding: 0 calc(24px / 2);
+    position: fixed;
+    left: 0;
+    right: 0;
+    z-index: 100;
+
+}
+.topnav .topnav-menu {
+    margin: 0;
+    padding: 0;
+}
+.topnav .navbar-nav .nav-link {
+    font-size: 0.95rem;
+    position: relative;
+    line-height: 22px;
+    padding: calc(33px / 2) 1.1rem;
+    color: #fff;
+    font-family: "Cerebri Sans,sans-serif";
+}
+.topnav .navbar-nav .nav-link i {
+    font-size: 15px;
+    display: inline-block;
+}
+.topnav .navbar-nav .nav-link:focus,
+.topnav .navbar-nav .nav-link:hover {
+    color: #00acc1;
+    background-color: transparent;
+}
+.topnav .navbar-nav .nav-item .dropdown.active > a.dropdown-toggle {
+    color: #00acc1;
+}
+@media (min-width: 992px) {
+    .topnav {
+        height: 82px;
+        z-index: 9;
+    }
+    .topnav .navbar-nav .nav-item:first-of-type .nav-link {
+        padding-left: 0;
+    }
+    .topnav .dropdown-item {
+        padding: 0.5rem 1.25rem;
+        min-width: 180px;
+        margin: 0 0.3rem;
+        width: auto;
+    }
+    .topnav .dropdown-item.active {
+        background-color: transparent;
+        color: #00acc1;
+    }
+    .topnav .dropdown.mega-dropdown .mega-dropdown-menu {
+        left: 0;
+        right: auto;
+    }
+    .topnav .dropdown .dropdown-menu {
+        padding: 0.3rem 0;
+        margin-top: 0;
+        border-radius: 0 0 0.25rem 0.25rem;
+    }
+    .topnav .dropdown .dropdown-menu .arrow-down::after {
+        right: 20px;
+        transform: rotate(-135deg) translateY(-50%);
+        position: absolute;
+    }
+    .topnav .dropdown .dropdown-menu .dropdown .dropdown-menu {
+        position: absolute;
+        top: 0 !important;
+        left: 100%;
+        display: none;
+    }
+    .topnav .dropdown:hover > .nav-link {
+        color: #00acc1;
+    }
+    .topnav .dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+    .topnav .dropdown:hover > .dropdown-menu > .dropdown:hover > .dropdown-item {
+        color: #00acc1;
+    }
+    .topnav .dropdown:hover > .dropdown-menu > .dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+    .navbar-toggle {
+        display: none;
+    }
+    body[data-layout-mode="horizontal"] .content-page {
+        padding: 55px 15px 65px 15px;
+    }
+}
+.arrow-down {
+    display: inline-block;
+}
+.arrow-down:after {
+    border-color: initial;
+    border-style: solid;
+    border-width: 0 0 1px 1px;
+    content: "";
+    height: 0.4em;
+    display: inline-block;
+    right: 5px;
+    top: 50%;
+    margin-left: 10px;
+    transform: rotate(-45deg) translateY(-50%);
+    transform-origin: top;
+    transition: all 0.3s ease-out;
+    width: 0.4em;
+}
+@media (max-width: 1366.98px) {
+    .topnav-menu .navbar-nav li:last-of-type .dropdown .dropdown-menu {
+        right: 100%;
+        left: auto;
+    }
+}
+@media (max-width: 991.98px) {
+    .topnav {
+        max-height: 360px;
+        overflow-y: auto;
+        padding: 0;
+    }
+    .topnav .navbar-nav .nav-link {
+        padding: 0.75rem 1.1rem;
+    }
+    .topnav .dropdown .dropdown-menu {
+        background-color: transparent;
+        border: none;
+        box-shadow: none;
+        padding-left: 15px;
+    }
+    .topnav .dropdown .dropdown-item {
+        position: relative;
+        background-color: transparent;
+    }
+    .topnav .dropdown .dropdown-item.active,
+    .topnav .dropdown .dropdown-item:active {
+        color: #00acc1;
+    }
+    .topnav .arrow-down::after {
+        right: 15px;
+        position: absolute;
+    }
+}
+.topnav .navbar-nav .nav-link i {
+    font-size: 30px !important;
+    display: block !important;
+    text-align: center !important;
+}
+
+.pro-user-name{
+  color: black!important;
+}

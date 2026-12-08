@@ -1,0 +1,15 @@
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| Pharmex Distribution System (Delivor) — Laravel 13 upgrade
+| Developed & maintained by: GRK AFRIDI
+|--------------------------------------------------------------------------
+*/
+
+use Illuminate\Foundation\Inspiring;
+use Illuminate\Support\Facades\Artisan;
+
+Artisan::command('inspire', function () {
+    $this->comment(Inspiring::quote());
+})->purpose('Display an inspiring quote');

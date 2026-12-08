@@ -1,0 +1,12 @@
+Item Code,Item Name,Category Name,Unit Name,Unit Size,Unit Cost,CTN Size,CTN Cost,Par Level,description,taxable,groups
+CAR307,Sundried Tomato & Basil Pesto Arancini Balls ,Arancini,Each,40g,0.2,50,10,10,dummy,yes,hot
+CAR256,Sundried Tomato & Basil Pesto Arancini Balls ,Arancini,Each,25g,0.2,50,10,10,dummy,yes,hot
+CAR306,Truffled Mushroom  & Parmesan Arancini Balls ,Arancini,Each,40g,0.2,50,10,10,dummy,yes,hot
+CAR257,Truffled Mushroom  & Parmesan Arancini Balls ,Arancini,Each,25g,0.2,50,10,10,dummy,yes,hot
+CAR411,Spinach and Cheese Arancini Balls ,Arancini,Each,25g,0.2,50,10,10,dummy,yes,hot
+CAR202,Pumpkin and Ricotta Arancini Balls ,Arancini,Each,25g,0.2,50,10,10,dummy,yes,hot
+CAR201,Tomato & Boconcini Arancini Balls ,Arancini,Each,25g,0.2,50,10,10,dummy,yes,hot
+CBF402,Wagyu Beef Patties,Mini Burgers,Each,40g,0.2,50,10,10,dummy,yes,cold
+CBF403,Angus Beef Patties,Mini Burgers,Each,40g,0.2,50,10,10,dummy,no,cold
+CMC201,Mini Hamburger Bun ,Mini Burgers,Each,20g,0.2,50,10,10,dummy,no,cold
+CCHI401,Chickens Tandoori Patties,Mini Burgers,Each,40g,0.2,50,10,10,dummy,no,cold
